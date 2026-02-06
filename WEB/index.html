@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Comparador de Precios</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        select {
+            padding: 10px;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f0f0f0;
+        }
+
+        tr.cheapest {
+            background-color: #e8f5e9;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🛒 Comparador de Precios</h1>
+    <p>Encuentra el mejor precio entre distintas tiendas</p>
+</header>
+
+<main>
+    <h2>Selecciona un producto</h2>
+
+    <select>
+        <option>Smartphone Samsung Galaxy S23</option>
+        <option>iPhone 14</option>
+        <option>Notebook Lenovo ThinkPad</option>
+        <option>Televisor 55" 4K</option>
+    </select>
+
+    <h2>Comparación de precios</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tienda</th>
+                <th>Precio</th>
+                <th>Envío</th>
+                <th>Disponibilidad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="cheapest">
+                <td>Tienda Online A</td>
+                <td class="price">$499.99</td>
+                <td>Gratis</td>
+                <td>En stock</td>
+            </tr>
+            <tr>
+                <td>Tienda Online B</td>
+                <td class="price">$529.99</td>
+                <td>$9.99</td>
+                <td>En stock</td>
+            </tr>
+            <tr>
+                <td>Tienda Física C</td>
+                <td class="price">$549.00</td>
+                <td>No aplica</td>
+                <td>Últimas unidades</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<footer>
+    © 2026 Comparador de Precios — Datos referenciales
+</footer>
+
+</body>
+</html>
